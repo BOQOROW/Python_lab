@@ -1,3 +1,8 @@
+
+def greet(name):
+    """Returns a personalized greeting string."""
+    return f"Hello, {name}! Welcome to the Python Lab assignment."
+
 def square(n):
     """Returns the square of a number."""
     return n ** 2
